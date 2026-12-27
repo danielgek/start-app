@@ -1,0 +1,15 @@
+{
+  "cli": { "version": ">= 28.0.0", "appVersionSource": "remote" },
+  "build": {
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "APP_VARIANT": "production",
+        "EXPO_PUBLIC_API_URL": "https://app.__DOMAIN__"
+      }
+    }
+  },
+  "submit": {
+    "production": { "android": { "track": "internal" } }
+  }
+}

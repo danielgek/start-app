@@ -1,0 +1,34 @@
+name: CI
+
+# The checks for a pull request. A new push stops the run for the push before.
+on:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    # #if self-hosted
+    runs-on: [self-hosted, macOS, ARM64]
+    # #endif
+    # #if github
+    runs-on: ubuntu-latest
+    # #endif
+    steps:
+      - uses: actions/checkout@v4
+        # #if self-hosted
+        with:
+          # Keeps node_modules from the job before. The install action removes all other leftovers.
+          clean: false
+        # #endif
+      - uses: ./.github/actions/install
+      - run: pnpm lint
+      - run: pnpm format:check
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build

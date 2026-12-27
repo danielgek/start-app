@@ -1,0 +1,30 @@
+name: Install
+description: Sets up pnpm and Node, and installs the dependencies.
+
+runs:
+  using: composite
+  steps:
+    # #if self-hosted
+    # node_modules stays, so the install below has almost nothing to do.
+    - shell: bash
+      run: git clean -ffdxq --exclude=node_modules
+    - uses: pnpm/action-setup@v4
+      with:
+        # Runners share a home directory, and this action wipes its install path on each job.
+        dest: ${{ runner.temp }}/setup-pnpm
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24
+    # The pnpm store stays on disk between jobs, so an Actions cache only adds time.
+    - shell: bash
+      run: pnpm install --frozen-lockfile --store-dir ~/.pnpm-store
+    # #endif
+    # #if github
+    - uses: pnpm/action-setup@v4
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24
+        cache: pnpm
+    - shell: bash
+      run: pnpm install --frozen-lockfile
+    # #endif

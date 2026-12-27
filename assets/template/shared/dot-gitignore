@@ -1,0 +1,14 @@
+node_modules
+.DS_Store
+dist
+*.local
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.tsbuildinfo
+.tanstack
+.wrangler
+.cloudflare
+.expo
+/.claude/worktrees

@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "react", "import"],
+  "categories": { "correctness": "error", "suspicious": "warn" },
+  "rules": {
+    "react/react-in-jsx-scope": "off",
+    "unicorn/no-array-sort": "off",
+    "no-unused-vars": ["error", { "ignoreRestSiblings": true }],
+    "import/no-unassigned-import": ["warn", { "allow": ["**/*.css", "expo-router/entry"] }]
+  },
+  "env": { "builtin": true },
+  "ignorePatterns": [
+    "**/routeTree.gen.ts",
+    "**/.cloudflare/**",
+    "**/components/ui/**",
+    "**/ios/**",
+    "**/android/**",
+    "**/scripts/reset-project.js"
+  ]
+}
