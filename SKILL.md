@@ -1,6 +1,6 @@
 ---
 name: start-app
-description: Starts a new app from an empty folder and takes it to production - private GitHub repo, TanStack Start with shadcn/ui on Cloudflare (D1, Drizzle, Better Auth), an Expo app in a pnpm monorepo when it is mobile, Matt Pocock skills with GitHub issues, a grill session, design in Cavy, tickets, parallel builds, then deploy, translations, multi-language screenshots and the App Store and Google Play. Use it whenever the user wants to start, bootstrap, scaffold or set up a new app, project, product or repo, says "new app", "empty folder", or "same setup as always", or wants to continue or launch an app that was started this way, even if they name only one step.
+description: Starts a new app from an empty folder and takes it to production - private GitHub repo, TanStack Start with shadcn/ui on Cloudflare (D1, Drizzle, Better Auth), an Expo app in a pnpm monorepo when it is mobile, Matt Pocock skills with GitHub issues, a grill session, design in Cavy, tickets, parallel builds, then domain, email, deploy, translations, multi-language screenshots and the App Store and Google Play. Use it whenever the user wants to start, bootstrap, scaffold or set up a new app, project, product or repo, says "new app", "empty folder", or "same setup as always", or wants to continue or launch an app that was started this way, even if they name only one step.
 ---
 
 # Start an app
@@ -34,7 +34,7 @@ Settle these first. An app ID can never change after the first store upload, and
 1. What is it, in one sentence?
 2. Web only, or mobile too?
 3. Name. Search for it in the App Store, Google Play and as a domain. Report what you found. A search cannot prove that a store name is free: only creating the app in App Store Connect reserves it.
-4. Domain, and for mobile the app ID, like `com.<owner>.<name>`.
+4. Domain: check names and prices with part 1 of `references/domains-and-email.md`. For mobile, also the app ID, like `com.<owner>.<name>`.
 
 **Done when** the user picked the name, kind, domain and app ID.
 
@@ -118,9 +118,10 @@ Run the first deploy (phase 9) early, after the first slice works. For mobile, s
 
 ## Phase 9: Cloudflare production
 
-Read `references/cloudflare.md`: database, secrets, domain, email, AI Gateway, order of the deploy.
+1. Read `references/domains-and-email.md`: buy and connect the domain, send login codes, receive support email.
+2. Read `references/cloudflare.md`: database, secrets, AI Gateway, order of the deploy.
 
-**Done when** a real person can log in on the real domain with a code from a real email.
+**Done when** a real person can log in on the real domain with a code from a real email, and an email to `support@<domain>` arrives.
 
 ## Phase 10: Languages
 

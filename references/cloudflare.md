@@ -32,7 +32,7 @@ Never use KV for logins, money or counters: it can give an old value.
 
 1. Ask for a yes. Log in with `npx cf auth login` (this is not the same login as Wrangler).
 2. Set the domain in the config: `domains: ['app.<domain>']`. This turns off the workers.dev address, unless `workersDev: true`.
-3. Turn on Email Sending for the domain (`cloudflare-email-service` skill). Without it, nobody can log in.
+3. Turn on Email Sending for the domain: see `domains-and-email.md`. Without it, nobody can log in.
 4. Put `BETTER_AUTH_URL` and a new `BETTER_AUTH_SECRET` in a temporary file outside the repo that only the user can read. Never use the secret of development.
 5. Try it with `--dry-run`, then `npx cf deploy --secrets-file <file>`. It makes the D1 database and R2 buckets. Delete the file.
 6. Find the database with `npx cf d1 list`, then `npx cf d1 migrations apply <id>`.

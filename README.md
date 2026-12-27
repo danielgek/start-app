@@ -12,7 +12,7 @@ It works in phases, and each one has a clear "done when", so you can stop and co
 6. Design in Cavy, a design canvas for agents (you can also use a different tool)
 7. Tickets
 8. Build in parallel
-9. Cloudflare production
+9. Cloudflare production: domain, email, database, secrets
 10. Languages
 11. App Store and Google Play, with pictures in all languages
 12. Launch
