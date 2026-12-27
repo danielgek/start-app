@@ -9,7 +9,7 @@ It works in phases, and each one has a clear "done when", so you can stop and co
 3. First code: TanStack Start, shadcn/ui, Cloudflare Workers, D1, Drizzle, Better Auth, and Expo for mobile
 4. [Matt Pocock's skills](https://github.com/mattpocock/skills) with GitHub issues
 5. Grill session
-6. Design
+6. Design in Cavy, a design canvas for agents (you can also use a different tool)
 7. Tickets
 8. Build in parallel
 9. Cloudflare production

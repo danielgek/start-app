@@ -1,6 +1,6 @@
 ---
 name: start-app
-description: Starts a new app from an empty folder and takes it to production - private GitHub repo, TanStack Start with shadcn/ui on Cloudflare (D1, Drizzle, Better Auth), an Expo app in a pnpm monorepo when it is mobile, Matt Pocock skills with GitHub issues, a grill session, design, tickets, parallel builds, then deploy, translations, multi-language screenshots and the App Store and Google Play. Use it whenever the user wants to start, bootstrap, scaffold or set up a new app, project, product or repo, says "new app", "empty folder", or "same setup as always", or wants to continue or launch an app that was started this way, even if they name only one step.
+description: Starts a new app from an empty folder and takes it to production - private GitHub repo, TanStack Start with shadcn/ui on Cloudflare (D1, Drizzle, Better Auth), an Expo app in a pnpm monorepo when it is mobile, Matt Pocock skills with GitHub issues, a grill session, design in Cavy, tickets, parallel builds, then deploy, translations, multi-language screenshots and the App Store and Google Play. Use it whenever the user wants to start, bootstrap, scaffold or set up a new app, project, product or repo, says "new app", "empty folder", or "same setup as always", or wants to continue or launch an app that was started this way, even if they name only one step.
 ---
 
 # Start an app
@@ -96,9 +96,9 @@ Grill the product first. Then cover what production needs, because these are cos
 
 **Done when** the user says that you both understand the same thing, and the docs are pushed.
 
-## Phase 6: Design
+## Phase 6: Design in Cavy
 
-Read `references/design.md`. Make the theme, then components, screens and flows. For a big choice, show a few options and let the user pick.
+Cavy is a design canvas with an MCP server. Read `references/cavy.md`; it also says what to do without Cavy. Make the theme, then components, screens and flows. For a big choice, show a few options and let the user pick.
 
 **Done when** the user approved the main screens.
 
@@ -124,7 +124,7 @@ Read `references/cloudflare.md`: database, secrets, domain, email, AI Gateway, o
 
 ## Phase 10: Languages
 
-English first. When the English texts are final, translate all of them: app, emails, site and store. Add one file for each language next to `en.ts` and list it in `index.ts`; the tests find missing texts. If the design tool can hold texts, put the same texts there, because the store pictures use them. Look at the longest language (often German) and at Hindi and Japanese on a small screen.
+English first. When the English texts are final, translate all of them: app, emails, site and store. Add one file for each language next to `en.ts` and list it in `index.ts`; the tests find missing texts. Put the same texts in Cavy (`import_text_keys`, `set_text_key_texts`), because the store pictures use them. Look at the longest language (often German) and at Hindi and Japanese on a small screen.
 
 **Done when** the tests pass for each language and no text is cut off.
 

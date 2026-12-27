@@ -5,10 +5,10 @@ If `personal.md` names an example project, look at it first. Copy the idea and t
 ## Steps
 
 1. **Story.** Pick 5 to 8 pictures. The first two must show why the app is good. One short caption for each. Use `screenshot-optimization`.
-2. **Design.** Make a few options, in English. The user picks one.
+2. **Design.** Make a few options in Cavy, in English. The user picks one.
 3. **Captions.** Translate them, one file for each language. Write them again when they get too long; do not only make the letters smaller.
 4. **Real screens.** Show the real app in each language, with made-up data in that language, on a local server. Never use production or real people. Set the time to 9:41, with full battery.
-5. **Make the pictures.** Use the design tool, or HTML to PNG with Playwright. One command must make all languages again.
+5. **Make the pictures.** Use Cavy, or HTML to PNG with Playwright. One command must make all languages again.
 6. **Check** sizes, text that is cut off, and the right language in each picture. Look at each one.
 7. **Show the user** all pictures on one page. Upload only after a yes.
 
